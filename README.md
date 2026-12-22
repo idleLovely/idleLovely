@@ -1,18 +1,26 @@
+<p align="center">
+  <img src="./assets/hero.svg" alt="idleLovely — Cyber Dev, Systems &amp; Gaming" width="100%" />
+</p>
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/c4yq) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/c4yq) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@c4yq) 
+<p align="center">
+  <a href="https://discord.gg/c4yq"><img src="https://img.shields.io/badge/Discord-c4yq-0D1117?style=for-the-badge&logo=discord&logoColor=5865F2&labelColor=090D16" alt="Discord" /></a>
+  <a href="https://instagram.com/c4yq"><img src="https://img.shields.io/badge/Instagram-@c4yq-0D1117?style=for-the-badge&logo=instagram&logoColor=E4405F&labelColor=090D16" alt="Instagram" /></a>
+  <a href="https://tiktok.com/@c4yq"><img src="https://img.shields.io/badge/TikTok-@c4yq-0D1117?style=for-the-badge&logo=tiktok&logoColor=00F0FF&labelColor=090D16" alt="TikTok" /></a>
+</p>
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Ant](https://img.shields.io/badge/Apache%20Ant-A81C7D?style=for-the-badge&logo=Apache%20Ant&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Quill](https://img.shields.io/badge/Quill-52B0E7?style=for-the-badge&logo=apache&logoColor=white) ![Sketch](https://img.shields.io/badge/Sketch-FFB387?style=for-the-badge&logo=sketch&logoColor=black) ![Invision](https://img.shields.io/badge/invision-FF3366?style=for-the-badge&logo=invision&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Ubisoft](https://img.shields.io/badge/Ubisoft-%23F5F5F5.svg?style=for-the-badge&logo=Ubisoft&logoColor=black) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white) ![EA](https://img.shields.io/badge/ea-%23000000.svg?style=for-the-badge&logo=ea&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=idleLovely&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=idleLovely&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=idleLovely&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<p align="center">
+  <a href="https://github.com/idleLovely/uxplay-windows-airplay"><img src="./assets/project-uxplay.svg" alt="uxplay-windows-airplay — AirPlay 2 Receiver for Windows 10/11" width="49%" /></a>
+  <img src="./assets/focus-areas.svg" alt="Core Focus Areas — Build &amp; Play" width="49%" />
+</p>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+### Tech Stack & Gaming
 
----
-[![](https://komarev.com/ghpvc/?username=idleLovely&icon=3&color=5)](https://visitcount.itsvg.in)
+| Area | Tools |
+| :--- | :--- |
+| **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-0F1420?style=flat-square&logo=typescript&logoColor=3178C6) ![C#](https://img.shields.io/badge/C%23-0F1420?style=flat-square&logo=dotnet&logoColor=A855F7) ![C++](https://img.shields.io/badge/C%2B%2B-0F1420?style=flat-square&logo=cplusplus&logoColor=00599C) ![Rust](https://img.shields.io/badge/Rust-0F1420?style=flat-square&logo=rust&logoColor=F97316) ![JavaScript](https://img.shields.io/badge/JavaScript-0F1420?style=flat-square&logo=javascript&logoColor=F7DF1E) ![Python](https://img.shields.io/badge/Python-0F1420?style=flat-square&logo=python&logoColor=3776AB) ![PowerShell](https://img.shields.io/badge/PowerShell-0F1420?style=flat-square&logo=gnubash&logoColor=00F0FF) |
+| **Platforms & Cloud** | ![.NET](https://img.shields.io/badge/.NET-0F1420?style=flat-square&logo=dotnet&logoColor=512BD4) ![Node.js](https://img.shields.io/badge/Node.js-0F1420?style=flat-square&logo=nodedotjs&logoColor=339933) ![Next.js](https://img.shields.io/badge/Next.js-0F1420?style=flat-square&logo=nextdotjs&logoColor=FFFFFF) ![Docker](https://img.shields.io/badge/Docker-0F1420?style=flat-square&logo=docker&logoColor=2496ED) ![Cloudflare](https://img.shields.io/badge/Cloudflare-0F1420?style=flat-square&logo=cloudflare&logoColor=F38020) ![MySQL](https://img.shields.io/badge/MySQL-0F1420?style=flat-square&logo=mysql&logoColor=4479A1) ![Git](https://img.shields.io/badge/Git-0F1420?style=flat-square&logo=git&logoColor=F05032) |
+| **Gaming & Engines** | ![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-0F1420?style=flat-square&logo=unrealengine&logoColor=FFFFFF) ![Steam](https://img.shields.io/badge/Steam-0F1420?style=flat-square&logo=steam&logoColor=66C0F4) ![Riot Games](https://img.shields.io/badge/Riot_Games-0F1420?style=flat-square&logo=riotgames&logoColor=D32936) ![Epic Games](https://img.shields.io/badge/Epic_Games-0F1420?style=flat-square&logo=epicgames&logoColor=FFFFFF) |
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+  <img src="./assets/footer.svg" alt="@idleLovely footer" width="100%" />
+</p>

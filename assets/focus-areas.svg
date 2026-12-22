@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 436 188" width="436" height="188" role="img" aria-labelledby="focus-title focus-desc">
+  <title id="focus-title">Core Focus — Build &amp; Play</title>
+  <desc id="focus-desc">Windows tooling, TypeScript and C#, C++ and Rust, and gaming and cloud.</desc>
+  <defs>
+    <linearGradient id="focusBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B101D"/>
+      <stop offset="100%" stop-color="#111327"/>
+    </linearGradient>
+    <linearGradient id="violetTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="70%" stop-color="#7C3AED" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0.25"/>
+    </linearGradient>
+    <radialGradient id="focusGlow" cx="90%" cy="12%" r="55%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="focusClip">
+      <rect x="1" y="1" width="434" height="186" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans {
+      font-family: 'Segoe UI', 'SF Pro Display', system-ui, -apple-system, sans-serif;
+    }
+    .mono {
+      font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    @keyframes diamondGlow {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.45; }
+    }
+    .d1 { animation: diamondGlow 2.8s ease-in-out infinite; }
+    .d2 { animation: diamondGlow 2.8s ease-in-out infinite 0.7s; }
+    .d3 { animation: diamondGlow 2.8s ease-in-out infinite 1.4s; }
+    .d4 { animation: diamondGlow 2.8s ease-in-out infinite 2.1s; }
+    @media (prefers-reduced-motion: reduce) {
+      .d1, .d2, .d3, .d4 { animation: none; }
+    }
+  </style>
+
+  <rect x="1" y="1" width="434" height="186" rx="12" fill="url(#focusBg)" stroke="#1E2942" stroke-width="1.2"/>
+
+  <g clip-path="url(#focusClip)">
+    <rect x="0" y="0" width="436" height="188" fill="url(#focusGlow)"/>
+    <rect x="0" y="0" width="436" height="2.4" fill="url(#violetTop)"/>
+  </g>
+
+  <!-- Chamfered violet corner brackets -->
+  <path d="M 10 26 L 10 10 L 26 10" fill="none" stroke="#A855F7" stroke-width="1.8" opacity="0.85"/>
+  <path d="M 410 178 L 426 178 L 426 162" fill="none" stroke="#A855F7" stroke-width="1.8" opacity="0.55"/>
+
+  <!-- Top row: badge + pill -->
+  <rect x="24" y="24" width="110" height="22" rx="11" fill="#1D1234" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="36" cy="35" r="2.8" fill="#C084FC"/>
+  <text x="45" y="38.2" class="mono" font-size="9.4" font-weight="700" letter-spacing="0.9" fill="#C084FC">CORE FOCUS</text>
+
+  <rect x="318" y="24" width="94" height="22" rx="11" fill="#111827" stroke="#243049" stroke-width="1"/>
+  <text x="365" y="38.2" class="mono" font-size="9.2" font-weight="600" text-anchor="middle" fill="#94A3B8">BUILD &amp; PLAY</text>
+
+  <!-- Row 1 -->
+  <polygon class="d1" points="30,66 35,71 30,76 25,71" fill="#00F0FF"/>
+  <text x="45" y="75" class="sans" font-size="13" font-weight="700" fill="#F1F5F9">Windows Tooling</text>
+  <text x="172" y="75" class="sans" font-size="11.8" fill="#94A3B8">native utilities, builds &amp; desktop UX</text>
+  <line x1="24" y1="87" x2="412" y2="87" stroke="#192236" stroke-width="1"/>
+
+  <!-- Row 2 -->
+  <polygon class="d2" points="30,96 35,101 30,106 25,101" fill="#A855F7"/>
+  <text x="45" y="105" class="sans" font-size="13" font-weight="700" fill="#F1F5F9">TypeScript &amp; C#</text>
+  <text x="172" y="105" class="sans" font-size="11.8" fill="#94A3B8">apps, automation &amp; modern tooling</text>
+  <line x1="24" y1="117" x2="412" y2="117" stroke="#192236" stroke-width="1"/>
+
+  <!-- Row 3 -->
+  <polygon class="d3" points="30,126 35,131 30,136 25,131" fill="#00F0FF"/>
+  <text x="45" y="135" class="sans" font-size="13" font-weight="700" fill="#F1F5F9">C++ &amp; Rust</text>
+  <text x="172" y="135" class="sans" font-size="11.8" fill="#94A3B8">systems tinkering &amp; performance</text>
+  <line x1="24" y1="147" x2="412" y2="147" stroke="#192236" stroke-width="1"/>
+
+  <!-- Row 4 -->
+  <polygon class="d4" points="30,156 35,161 30,166 25,161" fill="#C084FC"/>
+  <text x="45" y="165" class="sans" font-size="13" font-weight="700" fill="#F1F5F9">Gaming &amp; Cloud</text>
+  <text x="172" y="165" class="sans" font-size="11.8" fill="#94A3B8">engines, modding &amp; self-hosting</text>
+</svg>
