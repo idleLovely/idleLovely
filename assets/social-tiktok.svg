@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 296 62" width="296" height="62" role="img" aria-label="TikTok — @c4yq">
+  <defs>
+    <linearGradient id="bgT" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090D"/>
+      <stop offset="100%" stop-color="#111117"/>
+    </linearGradient>
+    <clipPath id="clipT">
+      <rect x="1" y="1" width="294" height="60" rx="11"/>
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', 'SF Pro Display', system-ui, -apple-system, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, monospace; }
+  </style>
+
+  <rect x="1" y="1" width="294" height="60" rx="11" fill="url(#bgT)" stroke="#1F1F2B" stroke-width="1.2"/>
+  <g clip-path="url(#clipT)">
+    <rect x="1" y="1" width="3.5" height="60" fill="#F4F4F5"/>
+  </g>
+
+  <rect x="18" y="13" width="36" height="36" rx="9" fill="#14141C" stroke="#3F3F4E" stroke-width="1"/>
+  <!-- Native TikTok glyph -->
+  <g transform="translate(27, 21) scale(0.84)">
+    <path d="M16.6 5.82s.51.5 0 0A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z" fill="#FF2A4B" transform="translate(0.9, 0.5)" opacity="0.75"/>
+    <path d="M16.6 5.82s.51.5 0 0A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z" fill="#F4F4F5"/>
+  </g>
+
+  <text x="68" y="25.5" class="mono" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#71717A">TIKTOK</text>
+  <text x="68" y="44.5" class="sans" font-size="14" font-weight="700" fill="#F4F4F5">@c4yq</text>
+  <text x="276" y="36" class="mono" font-size="13.5" font-weight="700" text-anchor="end" fill="#E4E4E7">&#x2197;</text>
+</svg>

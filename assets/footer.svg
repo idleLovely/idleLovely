@@ -1,50 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 48" width="900" height="48" role="img" aria-label="@idleLovely footer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 56" width="920" height="56" role="img" aria-label="@idleLovely footer">
   <defs>
-    <linearGradient id="lineLeft" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
-      <stop offset="65%" stop-color="#00F0FF" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#00F0FF"/>
+    <linearGradient id="fLineL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0"/>
+      <stop offset="68%" stop-color="#E11D48" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FF2A4B"/>
     </linearGradient>
-    <linearGradient id="lineRight" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#A855F7"/>
-      <stop offset="35%" stop-color="#A855F7" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    <linearGradient id="fLineR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF2A4B"/>
+      <stop offset="32%" stop-color="#E11D48" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#070A12" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#0B101D" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#070A12" stop-opacity="0"/>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#07070A" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0B0B10" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#07070A" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
   <style>
-    .mono {
-      font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
-    }
-    @keyframes nodePulse {
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, monospace; }
+    @keyframes fPulse {
       0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.45; transform: scale(0.8); }
+      50% { opacity: 0.4; transform: scale(0.78); }
     }
-    .center-node {
+    .fn {
       transform-box: fill-box;
       transform-origin: center;
-      animation: nodePulse 2.6s ease-in-out infinite;
+      animation: fPulse 2.4s ease-in-out infinite;
     }
     @media (prefers-reduced-motion: reduce) {
-      .center-node { animation: none; }
+      .fn { animation: none; }
     }
   </style>
 
-  <rect x="0" y="6" width="900" height="36" rx="8" fill="url(#footBg)"/>
+  <rect x="0" y="10" width="920" height="36" rx="8" fill="url(#fBg)"/>
+  <line x1="20" y1="28" x2="262" y2="28" stroke="url(#fLineL)" stroke-width="1.3"/>
+  <line x1="658" y1="28" x2="900" y2="28" stroke="url(#fLineR)" stroke-width="1.3"/>
 
-  <!-- Left & right glowing circuit rails -->
-  <line x1="20" y1="24" x2="262" y2="24" stroke="url(#lineLeft)" stroke-width="1.3"/>
-  <line x1="638" y1="24" x2="880" y2="24" stroke="url(#lineRight)" stroke-width="1.3"/>
+  <polygon class="fn" points="274,23 279,28 274,33 269,28" fill="#FF2A4B"/>
+  <polygon class="fn" points="646,23 651,28 646,33 641,28" fill="#FF2A4B"/>
 
-  <!-- Small circuit nodes -->
-  <polygon class="center-node" points="274,19 279,24 274,29 269,24" fill="#00F0FF"/>
-  <polygon class="center-node" points="626,19 631,24 626,29 621,24" fill="#A855F7"/>
-
-  <!-- Footer text -->
-  <text x="450" y="27.8" class="mono" font-size="10.8" font-weight="600" text-anchor="middle" letter-spacing="1.1" fill="#94A3B8">// <tspan fill="#E2E8F0">@idleLovely</tspan> · Windows · Systems · Gaming</text>
+  <text x="460" y="31.8" class="mono" font-size="10.8" font-weight="600" text-anchor="middle" letter-spacing="1.2" fill="#71717A">//  <tspan fill="#F4F4F5">@IDLELOVELY</tspan>  ·  WINDOWS · SYSTEMS · GAMING</text>
 </svg>

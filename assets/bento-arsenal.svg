@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 452 276" width="452" height="276" role="img" aria-labelledby="arsenal-title arsenal-desc">
+  <title id="arsenal-title">Stack &amp; Gaming — Toolkit</title>
+  <desc id="arsenal-desc">Languages, platforms and cloud, and gaming and engines used by idleLovely.</desc>
+  <defs>
+    <linearGradient id="arBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090D"/>
+      <stop offset="100%" stop-color="#0E0B10"/>
+    </linearGradient>
+    <linearGradient id="arTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="45%" stop-color="#E11D48" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+    <clipPath id="arClip">
+      <rect x="1" y="1" width="450" height="274" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', 'SF Pro Display', system-ui, -apple-system, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, monospace; }
+    .chip { fill: #12121A; stroke: #242432; stroke-width: 1; }
+    .chip-txt { font-family: 'Segoe UI', 'SF Pro Display', system-ui, sans-serif; font-size: 11px; font-weight: 600; fill: #E4E4E7; }
+    .grp { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, monospace; font-size: 9.2px; font-weight: 700; letter-spacing: 1px; fill: #71717A; }
+  </style>
+
+  <rect x="1" y="1" width="450" height="274" rx="14" fill="url(#arBg)" stroke="#1F1F2B" stroke-width="1.2"/>
+  <g clip-path="url(#arClip)">
+    <rect x="0" y="1" width="452" height="2" fill="url(#arTop)"/>
+  </g>
+
+  <path d="M 426 12 L 440 12 L 440 26" fill="none" stroke="#E11D48" stroke-width="1.7" opacity="0.88"/>
+
+  <!-- Header -->
+  <text x="26" y="36" class="mono" font-size="10.4" font-weight="700" letter-spacing="1" fill="#FB7185">03 // STACK &amp; GAMING</text>
+  <text x="426" y="36" class="mono" font-size="9.4" font-weight="600" text-anchor="end" letter-spacing="0.9" fill="#71717A">TOOLKIT</text>
+  <line x1="24" y1="50" x2="428" y2="50" stroke="#1E1E28" stroke-width="1"/>
+
+  <!-- Group 1: Languages -->
+  <text x="26" y="71" class="grp">LANGUAGES</text>
+
+  <g transform="translate(24, 79)">
+    <rect class="chip" x="0" y="0" width="90" height="24" rx="6"/>
+    <circle cx="12" cy="12" r="3" fill="#3178C6"/>
+    <text class="chip-txt" x="22" y="15.8">TypeScript</text>
+
+    <rect class="chip" x="98" y="0" width="48" height="24" rx="6"/>
+    <circle cx="110" cy="12" r="3" fill="#A855F7"/>
+    <text class="chip-txt" x="120" y="15.8">C#</text>
+
+    <rect class="chip" x="154" y="0" width="54" height="24" rx="6"/>
+    <circle cx="166" cy="12" r="3" fill="#60A5FA"/>
+    <text class="chip-txt" x="176" y="15.8">C++</text>
+
+    <rect class="chip" x="216" y="0" width="58" height="24" rx="6"/>
+    <circle cx="228" cy="12" r="3" fill="#F97316"/>
+    <text class="chip-txt" x="238" y="15.8">Rust</text>
+
+    <rect class="chip" x="282" y="0" width="72" height="24" rx="6"/>
+    <circle cx="294" cy="12" r="3" fill="#38BDF8"/>
+    <text class="chip-txt" x="304" y="15.8">Python</text>
+  </g>
+
+  <g transform="translate(24, 109)">
+    <rect class="chip" x="0" y="0" width="92" height="24" rx="6"/>
+    <circle cx="12" cy="12" r="3" fill="#FACC15"/>
+    <text class="chip-txt" x="22" y="15.8">JavaScript</text>
+
+    <rect class="chip" x="100" y="0" width="96" height="24" rx="6"/>
+    <circle cx="112" cy="12" r="3" fill="#22D3EE"/>
+    <text class="chip-txt" x="122" y="15.8">PowerShell</text>
+  </g>
+
+  <!-- Group 2: Platforms & Cloud -->
+  <text x="26" y="153" class="grp">PLATFORMS &amp; CLOUD</text>
+
+  <g transform="translate(24, 161)">
+    <rect class="chip" x="0" y="0" width="56" height="24" rx="6"/>
+    <circle cx="12" cy="12" r="3" fill="#A78BFA"/>
+    <text class="chip-txt" x="22" y="15.8">.NET</text>
+
+    <rect class="chip" x="64" y="0" width="74" height="24" rx="6"/>
+    <circle cx="76" cy="12" r="3" fill="#4ADE80"/>
+    <text class="chip-txt" x="86" y="15.8">Node.js</text>
+
+    <rect class="chip" x="146" y="0" width="72" height="24" rx="6"/>
+    <circle cx="158" cy="12" r="3" fill="#F4F4F5"/>
+    <text class="chip-txt" x="168" y="15.8">Next.js</text>
+
+    <rect class="chip" x="226" y="0" width="72" height="24" rx="6"/>
+    <circle cx="238" cy="12" r="3" fill="#38BDF8"/>
+    <text class="chip-txt" x="248" y="15.8">Docker</text>
+
+    <rect class="chip" x="306" y="0" width="92" height="24" rx="6"/>
+    <circle cx="318" cy="12" r="3" fill="#FB923C"/>
+    <text class="chip-txt" x="328" y="15.8">Cloudflare</text>
+  </g>
+
+  <g transform="translate(24, 191)">
+    <rect class="chip" x="0" y="0" width="68" height="24" rx="6"/>
+    <circle cx="12" cy="12" r="3" fill="#60A5FA"/>
+    <text class="chip-txt" x="22" y="15.8">MySQL</text>
+
+    <rect class="chip" x="76" y="0" width="50" height="24" rx="6"/>
+    <circle cx="88" cy="12" r="3" fill="#F97316"/>
+    <text class="chip-txt" x="98" y="15.8">Git</text>
+  </g>
+
+  <!-- Group 3: Gaming & Engines -->
+  <text x="26" y="233" class="grp">GAMING &amp; ENGINES</text>
+
+  <g transform="translate(24, 241)">
+    <rect class="chip" x="0" y="0" width="112" height="24" rx="6"/>
+    <circle cx="12" cy="12" r="3" fill="#F4F4F5"/>
+    <text class="chip-txt" x="22" y="15.8">Unreal Engine</text>
+
+    <rect class="chip" x="120" y="0" width="68" height="24" rx="6"/>
+    <circle cx="132" cy="12" r="3" fill="#66C0F4"/>
+    <text class="chip-txt" x="142" y="15.8">Steam</text>
+
+    <rect class="chip" x="196" y="0" width="96" height="24" rx="6"/>
+    <circle cx="208" cy="12" r="3" fill="#E11D48"/>
+    <text class="chip-txt" x="218" y="15.8">Riot Games</text>
+
+    <rect class="chip" x="300" y="0" width="96" height="24" rx="6"/>
+    <circle cx="312" cy="12" r="3" fill="#A1A1AA"/>
+    <text class="chip-txt" x="322" y="15.8">Epic Games</text>
+  </g>
+</svg>

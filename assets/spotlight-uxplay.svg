@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 198" width="920" height="198" role="img" aria-labelledby="sp-title sp-desc">
+  <title id="sp-title">uxplay-windows-airplay — Flagship Release</title>
+  <desc id="sp-desc">Zero-bloat AirPlay 2 receiver for Windows 10 and 11 with Wi-Fi screen and audio mirroring.</desc>
+  <defs>
+    <linearGradient id="spBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090D"/>
+      <stop offset="65%" stop-color="#0C0C12"/>
+      <stop offset="100%" stop-color="#130B0F"/>
+    </linearGradient>
+    <linearGradient id="spTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E11D48"/>
+      <stop offset="45%" stop-color="#FF2A4B" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#F4F4F5" stop-opacity="0.1"/>
+    </linearGradient>
+    <radialGradient id="spGlow" cx="85%" cy="35%" r="48%">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="spClip">
+      <rect x="1" y="1" width="918" height="196" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', 'SF Pro Display', system-ui, -apple-system, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, monospace; }
+    @keyframes beamWave {
+      0%, 100% { opacity: 0.2; }
+      50% { opacity: 1; }
+    }
+    @keyframes liveDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .w1 { animation: beamWave 1.8s ease-in-out infinite; }
+    .w2 { animation: beamWave 1.8s ease-in-out infinite 0.35s; }
+    .w3 { animation: beamWave 1.8s ease-in-out infinite 0.7s; }
+    .ld { animation: liveDot 2s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .w1, .w2, .w3, .ld { animation: none; }
+    }
+  </style>
+
+  <rect x="1" y="1" width="918" height="196" rx="14" fill="url(#spBg)" stroke="#1F1F2B" stroke-width="1.2"/>
+  <g clip-path="url(#spClip)">
+    <rect x="0" y="0" width="920" height="198" fill="url(#spGlow)"/>
+    <rect x="0" y="1" width="920" height="2" fill="url(#spTop)"/>
+  </g>
+
+  <!-- Corner accents -->
+  <path d="M 12 28 L 12 12 L 28 12" fill="none" stroke="#E11D48" stroke-width="1.8" opacity="0.9"/>
+  <path d="M 892 186 L 908 186 L 908 170" fill="none" stroke="#E11D48" stroke-width="1.8" opacity="0.7"/>
+
+  <!-- Left Content -->
+  <g>
+    <!-- Eyebrow pills -->
+    <rect x="36" y="26" width="166" height="22" rx="11" fill="#1A0C12" stroke="#E11D48" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="48" cy="37" r="2.6" fill="#FF2A4B"/>
+    <text x="57" y="40.3" class="mono" font-size="9.4" font-weight="700" letter-spacing="0.9" fill="#FDA4AF">01 // FLAGSHIP RELEASE</text>
+
+    <rect x="210" y="26" width="84" height="22" rx="11" fill="#12121A" stroke="#262634" stroke-width="1"/>
+    <text x="252" y="40.3" class="mono" font-size="9.3" font-weight="600" text-anchor="middle" fill="#A1A1AA">v2.0.0.1736</text>
+
+    <rect x="302" y="26" width="64" height="22" rx="11" fill="#12121A" stroke="#262634" stroke-width="1"/>
+    <text x="334" y="40.3" class="mono" font-size="9.3" font-weight="600" text-anchor="middle" fill="#A1A1AA">GPL-3.0</text>
+
+    <!-- Title -->
+    <text x="36" y="88" class="sans" font-size="26" font-weight="800" letter-spacing="-0.6" fill="#FAFAFA">uxplay-windows-airplay</text>
+    <rect x="36" y="99" width="52" height="2.2" rx="1.1" fill="#E11D48"/>
+
+    <!-- Description -->
+    <text x="36" y="124" class="sans" font-size="13.4" fill="#A1A1AA">Zero-bloat AirPlay 2 receiver for Windows 10/11 — stream Apple screen &amp; audio</text>
+    <text x="36" y="143" class="sans" font-size="13.4" fill="#A1A1AA">over Wi-Fi with zero ads, zero subscription, and EN / AR documentation.</text>
+
+    <!-- Bottom Chips -->
+    <rect x="36" y="159" width="102" height="22" rx="6" fill="#111118" stroke="#232330" stroke-width="1"/>
+    <text x="87" y="173.2" class="mono" font-size="9.5" text-anchor="middle" fill="#D4D4D8">Windows 10/11</text>
+
+    <rect x="146" y="159" width="76" height="22" rx="6" fill="#111118" stroke="#232330" stroke-width="1"/>
+    <text x="184" y="173.2" class="mono" font-size="9.5" text-anchor="middle" fill="#D4D4D8">AirPlay 2</text>
+
+    <rect x="230" y="159" width="114" height="22" rx="6" fill="#111118" stroke="#232330" stroke-width="1"/>
+    <text x="287" y="173.2" class="mono" font-size="9.5" text-anchor="middle" fill="#D4D4D8">Ready-to-Run ZIP</text>
+
+    <rect x="352" y="159" width="90" height="22" rx="6" fill="#111118" stroke="#232330" stroke-width="1"/>
+    <text x="397" y="173.2" class="mono" font-size="9.5" text-anchor="middle" fill="#D4D4D8">EN / AR Docs</text>
+  </g>
+
+  <!-- Vertical separator -->
+  <line x1="586" y1="24" x2="586" y2="174" stroke="#1E1E28" stroke-width="1"/>
+
+  <!-- Right Minimalist AirPlay Schematic & CTA -->
+  <g>
+    <rect x="606" y="24" width="278" height="114" rx="10" fill="#0D0D14" stroke="#20202C" stroke-width="1"/>
+
+    <!-- Phone silhouette -->
+    <rect x="630" y="46" width="38" height="68" rx="7" fill="#14141D" stroke="#3F3F4E" stroke-width="1.3"/>
+    <rect x="642" y="51" width="14" height="2.4" rx="1.2" fill="#272734"/>
+    <rect x="635" y="57" width="28" height="44" rx="3" fill="#09090D" stroke="#272734" stroke-width="0.8"/>
+    <circle class="ld" cx="649" cy="79" r="3.5" fill="#FF2A4B"/>
+    <line x1="643" y1="108" x2="655" y2="108" stroke="#52525B" stroke-width="1.6" stroke-linecap="round"/>
+
+    <!-- Animated AirPlay broadcast arcs -->
+    <g fill="none" stroke-width="1.8" stroke-linecap="round">
+      <path class="w1" d="M 684 71 A 14 14 0 0 1 684 91" stroke="#FF2A4B"/>
+      <path class="w2" d="M 696 64 A 22 22 0 0 1 696 98" stroke="#FDA4AF"/>
+      <path class="w3" d="M 709 57 A 30 30 0 0 1 709 105" stroke="#E11D48"/>
+    </g>
+
+    <!-- Windows Monitor silhouette -->
+    <rect x="734" y="40" width="126" height="74" rx="6" fill="#14141D" stroke="#3F3F4E" stroke-width="1.3"/>
+    <rect x="740" y="46" width="114" height="60" rx="3" fill="#08080C" stroke="#22222E" stroke-width="0.8"/>
+    <!-- Mirrored frame inside monitor -->
+    <rect x="752" y="54" width="90" height="44" rx="3" fill="#120B0F" stroke="#E11D48" stroke-opacity="0.55" stroke-width="1"/>
+    <circle class="ld" cx="762" cy="63" r="2.2" fill="#FF2A4B"/>
+    <text x="769" y="65.8" class="mono" font-size="7.6" font-weight="700" fill="#FDA4AF">AIRPLAY 2 · LIVE</text>
+    <line x1="762" y1="76" x2="824" y2="76" stroke="#272734" stroke-width="2" stroke-linecap="round"/>
+    <line x1="762" y1="84" x2="808" y2="84" stroke="#272734" stroke-width="2" stroke-linecap="round"/>
+    <!-- Stand -->
+    <line x1="797" y1="114" x2="797" y2="124" stroke="#3F3F4E" stroke-width="2.2"/>
+    <line x1="777" y1="124" x2="817" y2="124" stroke="#52525B" stroke-width="2.2" stroke-linecap="round"/>
+
+    <!-- CTA Pill -->
+    <rect x="606" y="149" width="278" height="30" rx="8" fill="#1A0B11" stroke="#E11D48" stroke-opacity="0.62" stroke-width="1.1"/>
+    <text x="745" y="167.8" class="mono" font-size="10.6" font-weight="700" text-anchor="middle" letter-spacing="1.1" fill="#FFE4E6">EXPLORE RELEASE  &#x2197;</text>
+  </g>
+</svg>

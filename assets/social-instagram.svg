@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 296 62" width="296" height="62" role="img" aria-label="Instagram — @c4yq">
+  <defs>
+    <linearGradient id="bgI" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090D"/>
+      <stop offset="100%" stop-color="#130B0F"/>
+    </linearGradient>
+    <clipPath id="clipI">
+      <rect x="1" y="1" width="294" height="60" rx="11"/>
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', 'SF Pro Display', system-ui, -apple-system, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, monospace; }
+  </style>
+
+  <rect x="1" y="1" width="294" height="60" rx="11" fill="url(#bgI)" stroke="#1F1F2B" stroke-width="1.2"/>
+  <g clip-path="url(#clipI)">
+    <rect x="1" y="1" width="3.5" height="60" fill="#E11D48"/>
+  </g>
+
+  <rect x="18" y="13" width="36" height="36" rx="9" fill="#1C0E14" stroke="#E11D48" stroke-opacity="0.38" stroke-width="1"/>
+  <!-- Native Instagram glyph -->
+  <g transform="translate(26, 21)" fill="none" stroke="#FB7185" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1.5" y="1.5" width="17" height="17" rx="4.8"/>
+    <circle cx="10" cy="10" r="4"/>
+    <circle cx="14.8" cy="5.2" r="1" fill="#FB7185" stroke="none"/>
+  </g>
+
+  <text x="68" y="25.5" class="mono" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#71717A">INSTAGRAM</text>
+  <text x="68" y="44.5" class="sans" font-size="14" font-weight="700" fill="#F4F4F5">@c4yq</text>
+  <text x="276" y="36" class="mono" font-size="13.5" font-weight="700" text-anchor="end" fill="#FB7185">&#x2197;</text>
+</svg>

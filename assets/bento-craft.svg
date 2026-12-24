@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 452 276" width="452" height="276" role="img" aria-labelledby="craft-title craft-desc">
+  <title id="craft-title">What I Build — Craft &amp; Systems</title>
+  <desc id="craft-desc">Windows tooling, TypeScript and C#, C++ and Rust systems, and gaming and cloud.</desc>
+  <defs>
+    <linearGradient id="cbBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090D"/>
+      <stop offset="100%" stop-color="#0E0B10"/>
+    </linearGradient>
+    <linearGradient id="cbTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E11D48"/>
+      <stop offset="70%" stop-color="#E11D48" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+    </linearGradient>
+    <clipPath id="cbClip">
+      <rect x="1" y="1" width="450" height="274" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', 'SF Pro Display', system-ui, -apple-system, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, monospace; }
+  </style>
+
+  <rect x="1" y="1" width="450" height="274" rx="14" fill="url(#cbBg)" stroke="#1F1F2B" stroke-width="1.2"/>
+  <g clip-path="url(#cbClip)">
+    <rect x="0" y="1" width="452" height="2" fill="url(#cbTop)"/>
+  </g>
+
+  <path d="M 12 26 L 12 12 L 26 12" fill="none" stroke="#E11D48" stroke-width="1.7" opacity="0.88"/>
+
+  <!-- Header -->
+  <text x="26" y="36" class="mono" font-size="10.4" font-weight="700" letter-spacing="1" fill="#FB7185">02 // WHAT I BUILD</text>
+  <text x="426" y="36" class="mono" font-size="9.4" font-weight="600" text-anchor="end" letter-spacing="0.9" fill="#71717A">CRAFT &amp; SYSTEMS</text>
+  <line x1="24" y1="50" x2="428" y2="50" stroke="#1E1E28" stroke-width="1"/>
+
+  <!-- Row 1 -->
+  <text x="26" y="83" class="mono" font-size="11.5" font-weight="700" fill="#E11D48">01</text>
+  <text x="60" y="79" class="sans" font-size="14" font-weight="700" fill="#F4F4F5">Windows Tooling</text>
+  <text x="60" y="97" class="sans" font-size="12" fill="#A1A1AA">Native utilities, clean builds &amp; desktop UX</text>
+  <line x1="24" y1="110" x2="428" y2="110" stroke="#181822" stroke-width="1"/>
+
+  <!-- Row 2 -->
+  <text x="26" y="137" class="mono" font-size="11.5" font-weight="700" fill="#E11D48">02</text>
+  <text x="60" y="133" class="sans" font-size="14" font-weight="700" fill="#F4F4F5">TypeScript &amp; C#</text>
+  <text x="60" y="151" class="sans" font-size="12" fill="#A1A1AA">Modern apps, automation &amp; developer tools</text>
+  <line x1="24" y1="164" x2="428" y2="164" stroke="#181822" stroke-width="1"/>
+
+  <!-- Row 3 -->
+  <text x="26" y="191" class="mono" font-size="11.5" font-weight="700" fill="#E11D48">03</text>
+  <text x="60" y="187" class="sans" font-size="14" font-weight="700" fill="#F4F4F5">C++ &amp; Rust</text>
+  <text x="60" y="205" class="sans" font-size="12" fill="#A1A1AA">Systems tinkering &amp; performance-first code</text>
+  <line x1="24" y1="218" x2="428" y2="218" stroke="#181822" stroke-width="1"/>
+
+  <!-- Row 4 -->
+  <text x="26" y="245" class="mono" font-size="11.5" font-weight="700" fill="#E11D48">04</text>
+  <text x="60" y="241" class="sans" font-size="14" font-weight="700" fill="#F4F4F5">Gaming &amp; Cloud</text>
+  <text x="60" y="259" class="sans" font-size="12" fill="#A1A1AA">Engines, modding &amp; self-hosted setups</text>
+</svg>
