@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 222 62" width="222" height="62" role="img" aria-label="Portfolio — idlelovely.github.io">
+  <defs>
+    <linearGradient id="bgW" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090D"/>
+      <stop offset="100%" stop-color="#160A10"/>
+    </linearGradient>
+    <clipPath id="clipW">
+      <rect x="1" y="1" width="220" height="60" rx="11"/>
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', 'SF Pro Display', system-ui, -apple-system, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, monospace; }
+  </style>
+
+  <rect x="1" y="1" width="220" height="60" rx="11" fill="url(#bgW)" stroke="#2A1620" stroke-width="1.2"/>
+  <g clip-path="url(#clipW)">
+    <rect x="1" y="1" width="3.5" height="60" fill="#FF2A4B"/>
+  </g>
+
+  <rect x="14" y="14" width="34" height="34" rx="9" fill="#1E0B13" stroke="#E11D48" stroke-opacity="0.5" stroke-width="1"/>
+  <g transform="translate(21, 21)" fill="none" stroke="#FDA4AF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="10" cy="10" r="8"/>
+    <ellipse cx="10" cy="10" rx="3.8" ry="8"/>
+    <line x1="2.2" y1="10" x2="17.8" y2="10"/>
+  </g>
+
+  <text x="58" y="25.5" class="mono" font-size="9" font-weight="700" letter-spacing="1.1" fill="#FB7185">PORTFOLIO</text>
+  <text x="58" y="44" class="sans" font-size="12.6" font-weight="700" fill="#FAFAFA">idlelovely.github.io</text>
+  <text x="208" y="36" class="mono" font-size="12.5" font-weight="700" text-anchor="end" fill="#FF2A4B">&#x2197;</text>
+</svg>
